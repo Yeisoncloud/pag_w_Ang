@@ -1,0 +1,345 @@
+* {
+    margin: 0px;
+    padding: 0px;
+  }
+body{
+    background: rgb(248, 247, 246);
+    border: 5px crimson;
+    padding: 5px;
+    border-bottom: 50px;
+    border-left: 5px;
+}
+
+H2{
+     font-size: 40px;
+}
+header{
+    
+    width: 101.8%;
+    height: 250px;
+    background: rgb(240, 209, 108);
+   
+    border:0.1px solid rgb(231, 243, 214);
+    
+   
+    
+    
+}
+header h3{
+    position: absolute;
+    border-bottom: 50px;
+    text-align: center;
+    color: rgb(180, 39, 39);
+    padding-left: 30px;
+    width: 30px;
+    height: 40px;
+    font-size: 35px;
+    top: 7px;
+}
+header input{
+    background: rgb(238, 221, 221);
+    position: absolute;
+    text-align: center;
+    left: 68pc;
+   
+    padding: 10px;
+    
+    
+}
+header #op img{
+background: yellowgreen;
+position: absolute;
+left: 80.5pc;
+height: 50px;
+width: 60px;
+border-radius: 90px;
+}
+header #op :hover{
+ border: 3px;
+transform: translate(2px);
+}
+header img{
+    
+    height: 250px;
+    width: 49%;
+    right: none;
+    
+}
+#sidebar {
+    position: fixed;
+    width: 200px;
+    height: 100%;
+    background: #44494e;
+    left: -200px;
+    transition: all 500ms linear;
+  }
+  
+  #sidebar.active {
+    left: 0px;
+  }
+  
+  #sidebar ul li {
+    color: rgba(226, 58, 58, 0.9);
+    list-style: none;
+    padding: 13.5px 10px;
+    border-bottom: 2px solid rgba(40, 185, 71, 0.3);
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    
+}
+#sidebar ul  a{
+    text-decoration: none;
+}
+#sidebar ul a li:hover{
+color:white;
+}
+  .logo {
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto; 
+  }
+  
+  #sidebar .toggle-btn {
+    position: absolute;
+    left: 220px;
+    top: 3px;
+    cursor: pointer;
+  }
+  
+  #sidebar .toggle-btn span {
+    display: inline-block;
+    width: 40px;
+    text-align: center;
+    font-size: 30px;
+    border: 3px solid rgb(93, 93, 94);
+  }
+  #sidebar .toggle-btn  i{
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      color: rgb(216, 50, 9);
+      font-size: 20px;
+  }
+  #sidebar .toggle-btn span:hover{
+      color: rgb(223, 229, 235);
+      background: rgb(51, 57, 59);
+      transform: translate(5px);
+  }
+  nav {
+      
+      width: 100%;
+      height: 60px;
+      top: 0px;
+
+  }
+  
+nav .iconos img{
+    position: relative;
+    display: inline-flex;
+    left: 1100px;
+    width: 45px;
+    height: 40px;
+    padding: 5px;
+    
+      
+}
+nav .iconos img:hover{
+    background:white;
+    border-radius: 10px;
+    transform: translate(8px);
+}
+
+
+main nav .banner {
+    display:inline-block;
+    position: static;
+    width: 95%;
+    background: url(imagen/banner.jpg);
+	background-size: cover;
+	text-align: center;
+	height: 60px;
+	line-height: 55px;
+	font-size: 26px;
+	font-weight: 200px;
+    color: #fff;
+    border: 1px solid transparent rgba(0, 0, 3, 3);
+    text-decoration: none;
+    font-size: 50px ;
+    
+}
+
+
+main nav {
+
+    width: 100%;
+    margin-left: 70px;
+}
+
+	
+ 
+Img{
+    width: 990px;
+    height: 380px;
+    
+}
+#contenedor{
+    
+    position: static;
+    top: 3px;
+    width: 990px ;
+    height: 380px;
+    margin: auto;
+    background: rgb(221, 208, 208);
+    overflow: hidden;
+    border: 5px solid rgb(71, 70, 67);
+  
+}
+#contenedor ul{
+   
+    position:static;
+    width: 100%;
+   height: 100%;
+   display: flex;
+
+   animation: slide 20s infinite alternate;
+
+    
+ }
+  
+#contenedor .slider .li{
+    position: relative;
+    width: 100%;
+    
+    background: blue;
+    list-style: none;
+}
+#contenedor .slider .li img{
+    position: relative;
+    width: 90%;
+    height: 100%;
+    
+
+
+}
+    
+    
+   
+@keyframes slide {
+   0%,20%{margin-left: 0px;
+     }
+    
+25%,45%{margin-left: -100%;
+}
+ 
+50%,70%{margin-left: -200%;
+}
+ 
+75%,100%{margin-left: -300%;
+}
+ }
+.sec{
+    background: rgb(208, 208, 214);
+    width: 100% ;
+    height: 1000px;
+   display: inline-flex;
+   margin-top: 20px;
+   margin-bottom: 2px;
+   border: 2px solid rgb(167, 177, 152);
+
+}
+.sec img {
+    width: 200px;
+    height: 235px;
+    margin: 3px;
+    position: relative;
+    display: inline-block;
+    border: 2px;
+    padding-right: 10px;
+    border-left: 20px;
+    color: whitesmoke;
+}
+.sec img:hover{
+   transform: translate(5px);
+
+}
+.sec article{
+    color: whitesmoke;
+    text-align: justify;
+
+}
+.union .sec li{
+    text-decoration: none;
+}
+.union .sec  p{
+    font-size: 20px;
+    text-align: justify;
+    padding: 20px;
+    
+}
+.sec dd strong{
+    text-align: justify;
+}
+.sec{
+    width: 100%;
+    height: 600px;
+}
+.comentarios{
+    background: rgb(179, 174, 161);
+    width: 400px ;
+    height: 600px;
+    border: 2px solid rgb(167, 177, 152);;
+    border-left: white solid 2px;
+    border-top: none;
+    border-right: none;
+    text-align: center;
+    color: rgb(221, 208, 208);
+    padding-top: 5px;
+ }
+ .comentarios img{
+     width: 210px;
+     height: 210px;
+     border-radius: 60%;
+     color: rgb(221, 208, 208);
+     
+ }
+
+  footer{      
+    background: rgb(240, 231, 231);
+    border: 2px solid rgb(167, 177, 152);;
+      width: 100%;
+      height: 100px;
+     border-top: none;
+     align-self: auto;
+
+  }  
+  .foot{
+      background: rgb(187, 187, 184);
+      width: 100%;
+      height: 4px;
+  }
+   footer img{
+    width: 100%;
+    height: 360px;
+    padding: 2px;
+} 
+footer img:hover{
+    background: rgb(240, 229, 229);
+  
+}
+footer .pago{
+    background: rgb(228, 217, 217);
+    width: 100%;
+    height: 100px;
+    border: 2px solid rgb(167, 177, 152);;
+    border-top: none;
+    
+      
+}
+footer .pago img{
+    width: 99.5%;
+    height: 300px;
+    border-bottom: 5px;
+    border: 2px solid rgb(167, 177, 152);
+    border: none;
+}
+    
+ 

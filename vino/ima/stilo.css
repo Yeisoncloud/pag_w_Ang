@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background:url(../ima/fon.jpg);
+    background-size: cover;
+    font-size: 40px;
+    color: honeydew;
+    padding: 50px;
+}
+.contenedor ul li{
+    display: inline-block;
+    border-radius: 10px;
+    
+}
+.contenedor ul li :hover{
+ background: rgba(0, 0, 0, 7);
+ transform: translate(5px);
+ border-radius: 20px;
+
+}
